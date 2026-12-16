@@ -55,4 +55,4 @@ Angus 指定三篇：
 
 ## GitHub 準備狀態
 
-使用者會另建 repo，再提供 remote URL。此處先建立本機 main 分支與可分享的初始提交；取得 URL 後檢查遠端是否已有內容，再接上 remote 並推送。避免 force push。不要把被忽略的本機資料補進 Git。
+已推送至 https://github.com/CuteOwOwO/communication ，remote 為 `origin`，預設工作分支為 `main` 並追蹤 `origin/main`。初始研究程式與資料提交為 `1473146`。遠端建立時為空；未使用 force push。不要把被忽略的本機資料補進 Git。
