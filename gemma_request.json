@@ -1,0 +1,18 @@
+{
+  "contents": [
+    {
+      "role": "user",
+      "parts": [
+        {
+          "text": "請用繁體中文，以五點各約 25 字，說明手機在行動網路下接收 LLM 串流回答時，可能有哪些耗電來源。"
+        }
+      ]
+    }
+  ],
+  "generationConfig": {
+    "maxOutputTokens": 300,
+    "thinkingConfig": {
+      "thinkingLevel": "minimal"
+    }
+  }
+}

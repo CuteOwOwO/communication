@@ -1,0 +1,46 @@
+通訊專題論文索引
+整理日期：2026-12-10
+
+依照 Angus 提供的三篇清單整理。PDF 只保存已核對標題的公開作者版本；正式出版連結另存成 .url，Windows 可雙擊開啟。
+
+01｜Adaptive DRX configuration to optimize device power saving and latency of mobile applications over LTE advanced network
+作者：Satish Chandra Jha, Ali Taha Koç, Rath Vannithamby, Murat Torlak
+出處：IEEE ICC 2013，6210–6214
+DOI：10.1109/ICC.2013.6655600
+正式連結：https://doi.org/10.1109/ICC.2013.6655600
+本機：01_Adaptive_DRX_ICC_2013.url
+全文狀態：未取得。已查作者網頁與公開全文索引，未找到公開 PDF；此環境直接向 IEEE PDF 端點下載回傳 HTTP 418，不能判定透過瀏覽器或臺大訂閱是否可下載。沒有把錯誤頁存為 PDF。
+
+02｜Integrated Power-Efficient Time-Frequency Operations With DRX and BWP Switching
+作者：Kuang-Hsun Lin, Cheng-Wei Tsai, Hung-Yu Wei
+出處：IEEE Transactions on Mobile Computing；Angus 清單標示 2024，作者公開稿標示 2023。
+DOI：10.1109/TMC.2023.3274776
+正式連結：https://doi.org/10.1109/TMC.2023.3274776
+本機：02_Integrated_DRX_BWP_TMC_author_version.pdf（15 頁）
+版本：作者實驗室公開稿，頁首標示 SUBMITTED TO IEEE TRANSACTION OF MOBILE COMPUTING，未保證與出版社最終排版完全相同。
+PDF 來源：https://wmnlab.ee.ntu.edu.tw/publication/Journal/%5BJ%5D2023_Integrated%20Power-Efficient%20Time-Frequency%20Operations%20With%20DRX%20and%20BWP%20Switching.pdf
+
+03｜DCP DRX: An Enhanced Power Saving Mechanism in NR
+作者：He-Hsuan Liu, Kuang-Hsun Lin, Hung-Yu Wei
+出處：IEEE GLOBECOM 2021，1–6
+DOI：10.1109/GLOBECOM46510.2021.9686039
+正式連結：https://doi.org/10.1109/GLOBECOM46510.2021.9686039
+本機：03_DCP_DRX_GLOBECOM_2021.url
+全文狀態：未取得指定的會議版。作者實驗室列有此會議論文，但沒有提供 PDF 連結；IEEE PDF 端點在此環境回傳 HTTP 418。
+
+04｜NR DCP: An Enhanced Power Saving Mechanism with Wake-up Signal Enabled DRX
+作者：He-Hsuan Liu, Kuang-Hsun Lin, Hung-Yu Wei
+出處：IEEE Transactions on Green Communications and Networking；公開稿為 2023，期刊卷期為 2024。
+DOI：10.1109/TGCN.2023.3312707
+正式連結：https://doi.org/10.1109/TGCN.2023.3312707
+本機：04_NR_DCP_TGCN_journal_followup_author_version.pdf（16 頁）
+版本關係：補充的後續期刊作者版，並非 03 的 2021 會議版。PDF 第 1 頁明確註記部分工作曾發表於 GLOBECOM 2021。
+PDF 來源：https://wmnlab.ee.ntu.edu.tw/publication/Journal/%5BJ%5D2023_NR_DCP__An_Enhanced_Power_Saving_Mechanism_with_Wake_up_Signal_Enabled_DRX.pdf
+
+閱讀時的概念對照
+01：LTE-A 中 DRX 參數的省電與延遲取捨；目前只核對書目與作者摘要，尚未取得全文。
+02：聯合安排 DRX 時間與 BWP 頻寬操作。
+03：5G NR 的 DCP 輔助 DRX；目前未讀到指定會議版全文。
+04：DCP 接收成功／失敗、預設喚醒行為、延遲及可靠度限制下的設定分析。
+
+下載稽核：download_manifest.json 記錄實際嘗試的 URL、回應狀態、成功 PDF 大小及 SHA-256。

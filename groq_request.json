@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "請用繁體中文，分成十小段，詳細解釋手機在行動網路下接收 LLM 串流回答時，可能產生哪些能耗；每段約 40 字。"
+    }
+  ],
+  "stream": true,
+  "max_completion_tokens": 600
+}

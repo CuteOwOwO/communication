@@ -1,0 +1,3 @@
+# Capture and packet parsing use only the Python standard library.
+# Used to render the Wi-Fi / USB comparison figures.
+matplotlib>=3.10,<4
